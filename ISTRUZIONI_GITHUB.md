@@ -1,38 +1,22 @@
-# Pacchetto completo — pagine di ricerca uniformate
+# Aggiornamento del sito
 
-## Caricamento
-
-Estrai lo ZIP e carica nella stessa cartella di pubblicazione del repository GitHub Pages i sei file HTML:
+Estrai lo ZIP e carica nella cartella di pubblicazione del repository GitHub Pages questi quattro file:
 
 - index.html
 - formal-methods.html
-- model-based.html
-- process-mining.html
+- robotics.html
 - blockchain.html
-- upraise.html
 
-Usa “Add file → Upload files”, poi “Commit changes”, e attendi la pubblicazione. Non occorre caricare lo ZIP o i documenti Markdown.
+La home presenta tre aree di ricerca, una sotto l’altra, con immagini illustrative e un’impaginazione aperta di testo e immagini: BPMN e animazione, processi e robot, blockchain. La pagina blockchain segue tre tappe: ChorChain, EveLog, ed estrazione e decodifica degli stati dei contratti.
+La pagina Robotics non contiene più i due blocchi introduttivi Top-down e Bottom-up. Il racconto delle due prospettive resta nel testo.
 
-Se home e UPRAISE sono già quelle dell’ultima consegna, puoi sostituire soltanto le quattro pagine di ricerca: la home e la pagina UPRAISE sono invariate rispetto a quel pacchetto. Se hai effettuato altre modifiche online, conservale prima di sostituire i file.
+## Rimozione delle pagine precedenti
 
-## Impostazione delle pagine di ricerca
+Se sono ancora presenti nel repository pubblicato, elimina anche model-based.html, process-mining.html e upraise.html. Il caricamento dei nuovi file non elimina automaticamente quelli vecchi. Le tre pagine sono già escluse da questo ZIP e i collegamenti interni sono stati rimossi.
 
-La pagina Formal Methods è esattamente quella della prova approvata. Alle altre tre pagine sono applicati lo stesso formato di sottotitoli, evidenziazioni essenziali, larghezza di lettura e gerarchia bibliografica: titolo cliccabile prima di autori e sede editoriale. Tutti i testi originali, i riepiloghi in corsivo, le 30 voci bibliografiche nel loro ordine e tutti i collegamenti sono conservati. I sottotitoli sono l’unico testo aggiunto alle pagine di ricerca.
+Usa “Add file → Upload files”, conferma le modifiche e attendi la pubblicazione. Non occorre caricare lo ZIP o questi documenti Markdown.
+Le immagini dei paper sono incorporate negli HTML; non servono cartelle di immagini o una compilazione.
 
-Il CSS delle aggiunte è incluso nei file HTML; non servono installazioni o compilazione. Le dimensioni dei sottotitoli e dei titoli bibliografici si adattano agli schermi più piccoli usando le stesse regole della prova approvata.
+Sono stati controllati i collegamenti interni, i riferimenti bibliografici e il contenuto dello ZIP. Nessun file è stato pubblicato online da questa sessione.
 
-## Contenuti conservati
-
-La home conserva il paragrafo About in prima persona, il nome UPRAISE corretto e i collegamenti alle quattro aree e al progetto. La pagina UPRAISE resta quella dell’ultima consegna. L’elenco LINK_PUBBLICAZIONI.md conserva la mappa dei collegamenti e le note bibliografiche già fornite. Le citazioni non sono state aggiornate o riscritte; l’accesso al testo completo dipende dalle condizioni delle pagine di destinazione.
-
-## Verifiche
-
-Per ciascuna delle tre pagine aggiornate è stata verificata la reversibilità delle sole modifiche di impaginazione: rimuovendo sottotitoli e grassetti e ripristinando l’ordine visivo dei dati bibliografici si recupera esattamente il file originale. Verificati anche 30 riferimenti nelle quattro pagine, conservazione e ordine dei collegamenti, riferimenti interni, collegamenti tra file, identità di home e UPRAISE con l’ultima consegna, identità della pagina Formal Methods con la prova approvata e validità dello ZIP.
-
-Resa in browser non verificata. Nessun file è stato pubblicato online.
-
-+
-+## Riquadro Overall
-+
-+Nelle quattro pagine di ricerca il paragrafo Overall ha ora uno sfondo rosa tenue #fcf5f6, già presente nel sito per il riquadro del libro, un bordo laterale nel colore rosa di accento e spaziatura interna adattabile agli schermi piccoli. Testo e corsivo sono invariati. Home, UPRAISE e collegamenti restano invariati. Se hai già caricato l’ultima versione puoi sostituire soltanto formal-methods.html, model-based.html, process-mining.html e blockchain.html.
-+
+La sezione STEM Education and Inclusion Projects segue Research Projects. Teaching è la penultima sezione e Contact è l’ultima. La scheda UPRAISE rimanda solo al sito ufficiale del progetto.
